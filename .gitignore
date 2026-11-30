@@ -1,0 +1,10 @@
+# Lean build output
+.lake/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# large generated certificates
+*.bin
+# third-party papers (copyrighted; see links in PLAN.md)
+*.pdf
