@@ -1,9 +1,12 @@
 name = "LeanBoardgames"
 version = "0.1.0"
-defaultTargets = ["Checkers", "Vendor"]
+defaultTargets = ["Checkers", "TicTacToe", "Vendor"]
 
 [[lean_lib]]
 name = "Checkers"
 
 [[lean_lib]]
 name = "Vendor"
+
+[[lean_lib]]
+name = "TicTacToe"

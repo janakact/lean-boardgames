@@ -70,6 +70,10 @@ then the start position is a draw under the formal rules.*
   ply 15 and roughly doubles each ply. 6×6 needs the 8×8 architecture (endgame slices +
   forward search + streaming checker), so it is the right pilot for 8×8.
 
+* 2026-11-30: **tic-tac-toe: draw**, `TicTacToe.tictactoe_draw`. Full-tree minimax evaluated by
+  the kernel (`decide +kernel`, ~3 min), with a soundness proof for the evaluator. No
+  `native_decide`, no certificate file. This works because the game always ends within 9 moves.
+
 ## 2b. Phase P7 at scale: GPU cluster
 
 The compute is large but bounded, so a GPU cluster can do it:
